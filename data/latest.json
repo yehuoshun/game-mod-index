@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "synced_at": "2026-12-07T02:31:07Z",
+  "synced_at": "2026-12-12T11:01:49Z",
   "mods": {
     "rebirth-hoarder-mod": {
       "repo": "yehuoshun/rebirth-hoarder-mod",
@@ -79,7 +79,7 @@
     "mod-examples": {
       "repo": "yehuoshun/sts2-mod-examples",
       "html_url": "https://github.com/yehuoshun/sts2-mod-examples",
-      "pushed_at": "2026-11-20T15:52:10Z",
+      "pushed_at": "2026-12-12T04:47:38Z",
       "default_branch": "main",
       "stars": 0,
       "forks": 0,
@@ -88,7 +88,7 @@
       "language": "C#",
       "license": null,
       "error": null,
-      "last_commit_at": "2026-11-20T15:51:25Z",
+      "last_commit_at": "2026-12-12T04:47:28Z",
       "latest_release": null,
       "first_seen": "2026-11-15",
       "status": "active"
